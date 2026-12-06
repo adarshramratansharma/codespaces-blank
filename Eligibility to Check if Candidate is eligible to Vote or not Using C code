@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main()
+{
+    int a=18,age;
+    printf("Enter Your Age:");
+    scanf("%d",&age);
+    a>=18? printf("Eligible to Vote"):printf("Ineligible to Vote");
+    return 0;
+}
